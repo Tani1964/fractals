@@ -1,0 +1,51 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#canvas1 {
+  background: black;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+#controls {
+  position: absolute;
+  padding: 10px;
+  border: 2px solid white;
+  left: 20px;
+  top: 20px;
+  width: 250px;
+  bottom: rgba(255, 255, 255, 0.15);
+}
+
+button {
+  background: white;
+  border: 1px solid white;
+  color: black;
+  padding: 10px 40px;
+  width: 225px;
+  font-size: 20px;
+  cursor: pointer;
+  margin: 5px 0;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(255, 255, 255, 0.3);
+}
+
+label,
+input {
+  color: white;
+  font-size: 16px;
+}
+
+input[type="range"] {
+  width: 150px;
+  margin: 10px 0;
+}
